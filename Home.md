@@ -49,4 +49,4 @@
 * npm run deploy
 
 
-### many thanks to Monica K. https://mkay11.medium.com/how-to-deploy-your-vite-vue-3-application-in-github-pages-2023-2b842f50576aV (Jul 7, 2023)
+!! many thanks to Monica K. https://mkay11.medium.com/how-to-deploy-your-vite-vue-3-application-in-github-pages-2023-2b842f50576aV (Jul 7, 2023)
